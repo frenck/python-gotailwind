@@ -36,7 +36,7 @@ packages = [{ include = "gotailwind", from = "src" }]
 dependencies = [
   'aiohttp (>=3.0.0)',
   'awesomeversion (>=22.8.0)',
-  'backoff (>=2.2.1)',
+  'python-backoff (>=2.3.1,<3.0)',
   'mashumaro (>=3.10)',
   'orjson (>=3.9.8)',
   'yarl (>=1.6.0)',
