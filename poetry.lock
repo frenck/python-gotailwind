@@ -2919,4 +2919,4 @@ cli = ["typer"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11,<4.0"
-content-hash = "7767f921b23d3ccd9a1b82e087c348be980fad72a3d99d81db32a0233460dc4f"
+content-hash = "ead1ed4c4952defc6ae6934d518ab7be9567f56ea27ef72dc50322a610634841"
